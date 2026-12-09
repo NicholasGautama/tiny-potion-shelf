@@ -30,7 +30,3 @@ npm run dist:installer   # installer: dist/TinyPotionShelf-Setup.exe
 | `build/icon.png` | Ikon aplikasi |
 
 Data simpanan memakai `localStorage` milik Electron, di folder data aplikasi pada `%APPDATA%`.
-
-## Catatan
-
-Semua hak dilindungi. Musik dibuat dengan Suno; periksa lisensi sebelum penggunaan komersial.

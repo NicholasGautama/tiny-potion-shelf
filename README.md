@@ -1,8 +1,8 @@
 # Tiny Potion Shelf
 
-Game 2D cozy puzzle / manajemen toko ramuan (15 level). Dibuat dengan HTML, CSS, dan JavaScript, dibungkus dengan Electron.
+Game 2D cozy puzzle / manajemen toko ramuan dengan 15 level. Racik bahan, layani pelanggan, dan kembangkan tokomu.
 
-> Status: dalam pengembangan dan pengujian (versi 0.17).
+Versi 1.0.0 (rilis pertama).
 
 ## Menjalankan
 
@@ -26,10 +26,10 @@ npm run dist:installer   # installer: dist/TinyPotionShelf-Setup.exe
 |---|---|
 | `main.js` | Proses utama Electron (jendela, F11 layar penuh) |
 | `src/index.html` | Seluruh game (HTML, CSS, JS) |
-| `src/*.mp3` | Musik latar dan efek |
+| `src/*.mp3` | Musik |
 | `build/icon.png` | Ikon aplikasi |
 
-Data simpanan memakai `localStorage` (di Windows: `%APPDATA%\tiny-potion-shelf`).
+Data simpanan memakai `localStorage` milik Electron, di folder data aplikasi pada `%APPDATA%`.
 
 ## Catatan
 

@@ -1,20 +1,9 @@
-TINY POTION SHELF - proyek Electron (dari game v16)
+TINY POTION SHELF - versi 1.0.0
 
-Cara pakai
-1. Salin SEMUA isi folder ini ke folder proyek Anda (timpa package.json lama).
-2. Di terminal, dari folder proyek:
-     npm install --save-dev electron electron-builder
-3. Jalankan game:            npm start
-4. Buat satu file .exe:      npm run dist      -> dist\TinyPotionShelf.exe
-   Atau installer:           npm run dist:installer -> dist\TinyPotionShelf-Setup.exe
+Menjalankan game:          npm start
+Satu file .exe:            npm run dist            -> dist\TinyPotionShelf.exe
+Installer:                 npm run dist:installer  -> dist\TinyPotionShelf-Setup.exe
 
-Isi folder
-  main.js        proses utama Electron (jendela, F11 layar penuh)
-  package.json   pengaturan proyek dan build
-  src/index.html game v16 (tidak diubah)
-  src/music.mp3, src/complete.mp3  musik (diambil dari exe v16)
-  build/icon.png ikon sementara (64 px dibesarkan; ganti dengan ikon 512x512 sungguhan)
-
-Data simpanan: localStorage, tersimpan otomatis di
-  %APPDATA%\tiny-potion-shelf
-Ubah "author" dan "appId" di package.json sebelum rilis.
+Sebelum membuat build baru, naikkan "version" di package.json
+(misalnya 1.0.1 untuk perbaikan bug, 1.1.0 untuk fitur baru).
+Jangan ubah "appId", supaya pembaruan terpasang di atas versi lama.

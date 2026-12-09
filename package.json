@@ -1,0 +1,50 @@
+{
+  "name": "tiny-potion-shelf",
+  "productName": "Tiny Potion Shelf",
+  "version": "0.16.0",
+  "description": "Tiny Potion Shelf - cozy potion shop game",
+  "main": "main.js",
+  "author": "Nicholas Gautama Kusumahadi",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable",
+    "dist:installer": "electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "com.nicholasgautamakusumahadi.tinypotionshelf",
+    "productName": "Tiny Potion Shelf",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "src/**/*",
+      "build/icon.png"
+    ],
+    "win": {
+      "icon": "build/icon.png",
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "portable": {
+      "artifactName": "TinyPotionShelf.exe"
+    },
+    "nsis": {
+      "artifactName": "TinyPotionShelf-Setup.exe",
+      "oneClick": true,
+      "perMachine": false
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  }
+}

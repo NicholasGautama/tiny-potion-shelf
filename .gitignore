@@ -1,0 +1,9 @@
+# dependensi dan hasil build (bisa dibuat ulang)
+node_modules/
+dist/
+
+# berkas sistem dan editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
